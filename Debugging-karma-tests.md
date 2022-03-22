@@ -32,10 +32,9 @@ You should see something like:
 
 Clicking the 'debug' button will take you to a new page, it should flicker and act strange as it runs through the tests. Each refresh of this page will fire off the test suite anew. 
 
-To debug, open the browser devtools and wait for sources to load- from there, you should be able to browse the sources `base/test/spec` folder to see all the test specs. In this example pic, we pared down the tests to only include the 'circularize' test because we were debugging it. You will probably see lots more tests when you try this: 
+To debug, open the browser devtools and wait for sources to load- from there, you should be able to browse the sources `base/test/spec` folder to see all the test specs. Simply navigate to the source file you want to debug, set a breakpoint in the devtools, and refresh the debug runner tab. You should hit your breakpoint! 
 
-![image](https://user-images.githubusercontent.com/1887955/159550238-b63f6e8a-0975-4185-a4c7-3dbfff08e419.png)
-
+![image](https://user-images.githubusercontent.com/1887955/159550743-b65fe459-f768-42e3-ac0e-72fffab100db.png)
 
 ## Debugging a single file: 
 
