@@ -30,4 +30,24 @@ You should see something like:
 ![image](https://user-images.githubusercontent.com/1887955/159295062-2886b840-5bbf-4de7-96b0-27fc8cb48cac.png)
 
 
-Clicking the 'debug' button will take you to a new page where you can debug and step through the tests. 
+Clicking the 'debug' button will take you to a new page, it should flicker and act strange as it runs through the tests. Each refresh of this page will fire off the test suite anew. 
+
+To debug, open the browser devtools and wait for sources to load- from there, you should be able to browse the sources `base/test/spec` folder to see all the test specs. 
+
+## Debugging a single file: 
+
+edit the `karma.conf.cjs` so that the `files:[]` directive has the final line commented. Replace it with the test spec(s) you want. 
+
+ex: 
+![image](https://user-images.githubusercontent.com/1887955/159549264-4a466972-8b7c-43f3-8c90-cb83e361601a.png)
+
+## Refreshing your sources
+Once you get into a groove you're going to want to test and re-test your sources. There's no need to kill the entire npm process each time you want to load new code- simply refresh the browser tab. 
+
+NOTE: While debugging, you will have two tabs open. one to the main test runner, and the debug one. You need to refresh the main tab, then the debug runner tab to load new code. If you just want to re-run your current test run but haven't changed any code, just reload the debug runner tab.
+
+Here's what they look like in chrome: 
+![image](https://user-images.githubusercontent.com/1887955/159549977-83e3cc39-0ca9-4f63-a44a-e5a20529eaef.png)
+
+ 
+If you make a modification to code that's under test, refresh the browser tab
