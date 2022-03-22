@@ -32,7 +32,10 @@ You should see something like:
 
 Clicking the 'debug' button will take you to a new page, it should flicker and act strange as it runs through the tests. Each refresh of this page will fire off the test suite anew. 
 
-To debug, open the browser devtools and wait for sources to load- from there, you should be able to browse the sources `base/test/spec` folder to see all the test specs. 
+To debug, open the browser devtools and wait for sources to load- from there, you should be able to browse the sources `base/test/spec` folder to see all the test specs. In this example pic, we pared down the tests to only include the 'circularize' test because we were debugging it. You will probably see lots more tests when you try this: 
+
+![image](https://user-images.githubusercontent.com/1887955/159550238-b63f6e8a-0975-4185-a4c7-3dbfff08e419.png)
+
 
 ## Debugging a single file: 
 
@@ -47,6 +50,7 @@ Once you get into a groove you're going to want to test and re-test your sources
 NOTE: While debugging, you will have two tabs open. one to the main test runner, and the debug one. You need to refresh the main tab, then the debug runner tab to load new code. If you just want to re-run your current test run but haven't changed any code, just reload the debug runner tab.
 
 Here's what they look like in chrome: 
+
 ![image](https://user-images.githubusercontent.com/1887955/159549977-83e3cc39-0ca9-4f63-a44a-e5a20529eaef.png)
 
  
