@@ -38,9 +38,18 @@ Now we need to curate the data a bit for test consumption. For each file you sav
 
 This will load the canned data into the global variable we specified, so that the benchmark test can use it for the render step. 
 
+## Issues with file size
+
+The amount of data we load at low zooms, such as zoom 15 over dense urban areas, can be in the 100s of Megabytes. As such, checking this kind of file in raw format doesn't work for github, so we have added a zipper/unzipper step in both the npm actions and as part of the benchmark.yml directive in github actions. 
+
+Right now, there is a tokyo zip file with three different zoom's worth of data that the benchmark tests use. The Zoom 15 data unpacks at well over 100MB, which violates github's file size directive for a committed file! 
+
+Just know that the `npm run benchmark` directive will automagically unzip and clean up the raw .json files each time you run it. 
 
 ## The Benchmarking code
 
-Some Benchmarking code is written to iterate over each .json file. We'll need to manually iterate over each variable's worth of 
+Some Benchmarking code (in the form of a bench.html file) picks up all the tokyo data from each .js file. by using `<script src>` tags assuming that the files have been unpacked. Each of those files loads .json data into a global variable, which the `test/benchmark/tests/bench.js` then uses in each test suite in calls such as `setup(tokyo_15)`, which unpacks the global var into zoom, projection, graph data, and renderable entity data. 
+
+Then the benchmark is captured and emitted to the console. 
 
 
