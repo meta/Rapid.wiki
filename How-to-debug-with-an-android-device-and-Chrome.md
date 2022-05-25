@@ -13,4 +13,4 @@ You will need:
 When you're done setup, you should see your device in the `chrome://inspect/#devices` page: 
 ![image](https://user-images.githubusercontent.com/1887955/158639276-a06a4259-11b9-4e3e-b3bf-c12a8359b10b.png)
 
-
+If you click on 'port forwarding' and set '8080' -> '127.0.0.1:8080' this will allow you to debug the app by entering 'localhost:8080' into the browser bar. 
