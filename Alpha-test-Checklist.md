@@ -74,8 +74,8 @@ Key:
 - [x] `⌘ Cmd + S` saves changes to OSM
 
 ### RapiD AI-Assist
-- [ ] `A` 🚢  adds the selected rapid feature ~[#522](https://github.com/facebookincubator/RapiD/issues/522)~ FIXED!
-- [ ] `D` 🚢  ignores the selected feature ~[#522](https://github.com/facebookincubator/RapiD/issues/522)~ FIXED!
+- [x] `A` 🚢  adds the selected rapid feature ~[#522](https://github.com/facebookincubator/RapiD/issues/522)~ FIXED!
+- [x] `D` 🚢  ignores the selected feature ~[#522](https://github.com/facebookincubator/RapiD/issues/522)~ FIXED!
 
 ### Operations
 - [x] `A` continues a line at the selected endpoint
