@@ -67,42 +67,42 @@ Key:
 - [x] ` ↵Return or ⎋Esc` should finish drawing a line or area
 
 ### Commands
-- [ ] `⌘ Cmd + C` copies selected feature
-- [ ] `⌘ Cmd + V` pastes selected feature
-- [ ] `⌘ Cmd + Z` Undoes last edit
-- [ ] `⌘ Cmd + ⇧ Shift + C` Redoes last edit
-- [ ] `⌘ Cmd + S` saves changes to OSM
+- [x] `⌘ Cmd + C` copies selected feature
+- [ ] :bug: `⌘ Cmd + V` pastes selected feature [#523](https://github.com/facebookincubator/RapiD/issues/523)
+- [x] `⌘ Cmd + Z` Undoes last edit
+- [x] `⌘ Cmd + ⇧ Shift + Z` Redoes last edit
+- [x] `⌘ Cmd + S` saves changes to OSM
 
 ### RapiD AI-Assist
-- [ ] `A` adds the selected rapid feature
-- [ ] `D` ignores the selected feature
+- [ ] `A` 🐛 adds the selected rapid feature [#522](https://github.com/facebookincubator/RapiD/issues/522)
+- [ ] `D` 🐛 ignores the selected feature [#522](https://github.com/facebookincubator/RapiD/issues/522)
 
 ### Operations
-- [ ] `A` continues a line at the selected endpoint
-- [ ] `C` combines (merges) selected features
-- [ ] `D` disconnects the selected features
-- [ ] `E` extracts a point from a feature
-- [ ] `X` splits features at the selected points
+- [x] `A` continues a line at the selected endpoint
+- [ ] 🐛 `C` combines (merges) selected features (Can't multi-select because of [#505]: (https://github.com/facebookincubator/RapiD/issues/505)
+- [ ] `D` disconnects the selected features (Can't disconnect because of [#505]: (https://github.com/facebookincubator/RapiD/issues/505) )
+- [ ] `E` extracts a point from a feature (Can't extract because that selects multiple [#505]: (https://github.com/facebookincubator/RapiD/issues/505) )
+- [ ] `X` splits features at the selected points (Can't split because that selects both split way segments [#505]: (https://github.com/facebookincubator/RapiD/issues/505) )
 - [ ] `v` reverses the selected features
-- [ ] `m` moves the selected features
-- [ ] `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount
-- [ ] `⌥Option ⇧Shift` + `↓, ↑, ←, →` nudge the feature by a lot
-- [ ] `⇧Shift` + `+` or `-` scales the feature
-- [ ] `⌥Option⇧Shift` + `+` or `-` scales the feature
-- [ ] `R` rotates the selected features
-- [ ] `Q` squares the corners of a line or area
-- [ ] `S` straightens the line or group of points
-- [ ] `O` circularizes a closed line or area
-- [ ] `T` flips features across the long axis
-- [ ] `Y flips features across the shorter axis
-- [ ] `⌘Cmd + ⌫Delete` deletes the selected feature
-- [ ] `⇧Shift + C` cycles the road tag preset for a way
+- [x] 🐛 `m` moves the selected features [#524](https://github.com/facebookincubator/RapiD/issues/524)
+- [ ] 🐛 `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
+- [ ] 🐛 `⌥Option ⇧Shift` + `↓, ↑, ←, →` nudge the feature by a lot [#525](https://github.com/facebookincubator/RapiD/issues/525)
+- [ ] 🐛 `⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
+- [ ] 🐛 `⌥Option⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
+- [x] `R` rotates the selected features
+- [x] `Q` squares the corners of a line or area
+- [x] `S` straightens the line or group of points
+- [x] `O` circularizes a closed line or area
+- [x] `T` flips features across the long axis
+- [x] `Y flips features across the shorter axis
+- [x] `⌘Cmd + ⌫Delete` deletes the selected feature
+- [x] 🐛 `⇧Shift + C` cycles the road tag preset for a way [#527](https://github.com/facebookincubator/RapiD/issues/527)
 
 ## Tools
 
 ### Information
-- [ ] `⌘Cmd + I` Toggles all information panels
-- [ ] `⌘Cmd + ⇧Shift + B` Toggles Background panel
-- [ ] `⌘Cmd + ⇧Shift + H` Toggles History panel
-- [ ] `⌘Cmd + ⇧Shift + L` Toggles Location panel
-- [ ] `⌘Cmd + ⇧Shift + M` Toggles Measurement panel
+- [x] `⌘Cmd + I` Toggles all information panels
+- [x] `⌘Cmd + ⇧Shift + B` Toggles Background panel
+- [x] `⌘Cmd + ⇧Shift + H` Toggles History panel
+- [x] `⌘Cmd + ⇧Shift + L` Toggles Location panel
+- [x] `⌘Cmd + ⇧Shift + M` Toggles Measurement panel
