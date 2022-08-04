@@ -61,8 +61,8 @@ Key:
 - [x] `1` Add Point mode
 - [ ] 🐛 `2` Add Line mode [#518](https://github.com/facebookincubator/RapiD/issues/518)
 - [ ] 🐛  `3` Add Area mode [#519](https://github.com/facebookincubator/RapiD/issues/519)
-- [ ] :bug: `N` Add Note mode [#520](https://github.com/facebookincubator/RapiD/issues/520), 
-- [ ] :bug: l-click, tap, or `Spacebar` should add a point or note while in this mode [#521](https://github.com/facebookincubator/RapiD/issues/521)
+- [ ] 🐛  `N` Add Note mode [#520](https://github.com/facebookincubator/RapiD/issues/520), 
+- [ ] 🐛  l-click, tap, or `Spacebar` should add a point or note while in this mode [#521](https://github.com/facebookincubator/RapiD/issues/521)
 - [x] `⌥ Option` holding should disable point snapping 
 - [x] ` ↵Return or ⎋Esc` should finish drawing a line or area
 
