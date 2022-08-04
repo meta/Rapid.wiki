@@ -79,10 +79,10 @@ Key:
 
 ### Operations
 - [x] `A` continues a line at the selected endpoint
-- [ ] 🐛 `C` combines (merges) selected features (Can't multi-select because of [#505]: (https://github.com/facebookincubator/RapiD/issues/505)
-- [ ] `D` disconnects the selected features (Can't disconnect because of [#505]: (https://github.com/facebookincubator/RapiD/issues/505) )
-- [ ] `E` extracts a point from a feature (Can't extract because that selects multiple [#505]: (https://github.com/facebookincubator/RapiD/issues/505) )
-- [ ] `X` splits features at the selected points (Can't split because that selects both split way segments [#505]: (https://github.com/facebookincubator/RapiD/issues/505) )
+- [ ] 🐛 `C` combines (merges) selected features (Can't multi-select because of [#505](https://github.com/facebookincubator/RapiD/issues/505)
+- [ ] `D` disconnects the selected features (Can't disconnect because of [#505](https://github.com/facebookincubator/RapiD/issues/505) )
+- [ ] `E` extracts a point from a feature (Can't extract because that selects multiple [#505](https://github.com/facebookincubator/RapiD/issues/505) )
+- [ ] `X` splits features at the selected points (Can't split because that selects both split way segments [#505](https://github.com/facebookincubator/RapiD/issues/505) )
 - [ ] `v` reverses the selected features
 - [x] 🐛 `m` moves the selected features [#524](https://github.com/facebookincubator/RapiD/issues/524)
 - [ ] 🐛 `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
