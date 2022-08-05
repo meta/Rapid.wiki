@@ -84,7 +84,7 @@ Key:
 - [x] `D` 🚢 disconnects the selected features ~(Can't disconnect because of [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
 - [x] `E` 🚢 extracts a point from a feature ~(Can't extract because that selects multiple [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
 - [x] `X` 🚢 splits features at the selected points ~(Can't split because that selects both split way segments [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
-- [ ] `v` reverses the selected features
+- [x] `v` reverses the selected features
 - [x] 🐛 `m` moves the selected features [#524](https://github.com/facebookincubator/RapiD/issues/524)
 - [ ] 🐛 `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
 - [ ] 🐛 `⌥Option ⇧Shift` + `↓, ↑, ←, →` nudge the feature by a lot [#525](https://github.com/facebookincubator/RapiD/issues/525)
