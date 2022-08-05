@@ -1,6 +1,7 @@
 Key: 
 ❗ is for issues that we aren't planning on shipping and are known to not be working. Each of these should have an issue link associated. 
 🐛 is for a known bug that we still need to fix prior to getting this release out the door. Should also link out to issues created. 
+🚢 is for an issue whose bug as been squashed. Ship it!
 
 #Keyboard Shortcuts
 
@@ -36,8 +37,8 @@ Key:
 
 ### Selecting Features
 - [x] l-click, tap, or space selects a feature
-- [ ] ❗  shift + l-click selects multiple [#505](https://github.com/facebookincubator/RapiD/issues/505)
-- [ ] ❗  shift+ l-click + drag draws a lasso selection around features [#505](https://github.com/facebookincubator/RapiD/issues/505)
+- [ ] 🚢 shift + l-click selects multiple ~[#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
+- [ ] ❗  shift+ l-click + drag draws a lasso selection around features [#531](https://github.com/facebookincubator/RapiD/issues/531)
 - [x] `⌘ F` finds features matching search text
 
 ### With features selected
@@ -79,10 +80,10 @@ Key:
 
 ### Operations
 - [x] `A` continues a line at the selected endpoint
-- [ ] 🚢 `C` combines (merges) selected features ~(Can't multi-select because of [#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
-- [ ] 🚢 `D` disconnects the selected features ~(Can't disconnect because of [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
-- [ ] 🚢 `E` extracts a point from a feature ~(Can't extract because that selects multiple [#530]~ FIXED!(https://github.com/facebookincubator/RapiD/issues/530) )
-- [ ] 🚢 `X` splits features at the selected points ~(Can't split because that selects both split way segments [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
+- [x] `C` 🚢 combines (merges) selected features ~(Can't multi-select because of [#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
+- [x] `D` 🚢 disconnects the selected features ~(Can't disconnect because of [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
+- [x] `E` 🚢 extracts a point from a feature ~(Can't extract because that selects multiple [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
+- [x] `X` 🚢 splits features at the selected points ~(Can't split because that selects both split way segments [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
 - [ ] `v` reverses the selected features
 - [x] 🐛 `m` moves the selected features [#524](https://github.com/facebookincubator/RapiD/issues/524)
 - [ ] 🐛 `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
