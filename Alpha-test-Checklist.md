@@ -54,7 +54,7 @@ Key:
 - [ ] 🐛 `\` or `Pause` switches parent way [#517](https://github.com/facebookincubator/RapiD/issues/517)
 
 ### With Way Selected
-- [ ] ❗ `⌘ ↓` selects child nodes [#505](https://github.com/facebookincubator/RapiD/issues/505)
+- [x] 🚢  `⌘ ↓` selects child nodes ~[#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
 
 ## Editing
 
