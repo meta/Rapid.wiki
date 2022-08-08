@@ -97,7 +97,7 @@ Key:
 - [x] `T` flips features across the long axis
 - [x] `Y flips features across the shorter axis
 - [x] `⌘Cmd + ⌫Delete` deletes the selected feature
-- [x] 🐛 `⇧Shift + C` cycles the road tag preset for a way [#527](https://github.com/facebookincubator/RapiD/issues/527)
+- [x] 🚢  `⇧Shift + C` cycles the road tag preset for a way ~[#527](https://github.com/facebookincubator/RapiD/issues/527)~ FIXED!
 
 ## Tools
 
