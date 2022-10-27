@@ -3,6 +3,15 @@ Key:
  is for a known bug that we still need to fix prior to getting this release out the door. Should also link out to issues created. 
  is for an issue whose bug as been squashed. Ship it!
 
+
+# Test Suite passes
+- [ ] Fix any/all issues with 'npm test' that have crept in since our last release. 
+
+# Bundle size
+   Inspect and compare bundle sizes and ensure: 
+- [ ] No imports are double-included
+- [ ] No bundled dependencies are unexpectedly large
+
 #Keyboard Shortcuts
 
 ## Browsing: 
@@ -37,12 +46,12 @@ Key:
 
 ### Selecting Features
 - [ ] l-click, tap, or space selects a feature
-- [ ]  shift + l-click selects multiple ~[#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
+- [ ]  shift + l-click selects multiple 
 - [ ]   shift+ l-click + drag draws a lasso selection around features [#531](https://github.com/facebookincubator/RapiD/issues/531)
 - [ ] `⌘ F` finds features matching search text
 
 ### With features selected
-- [ ]  Right-click or long press or menu button (space bar) toggles the edit menu [#516](https://github.com/facebookincubator/RapiD/issues/516)
+- [ ]  Right-click or long press or menu button (space bar) toggles the edit menu 
 - [ ] `Z` zooms to the selected features
 
 ### With node selected
@@ -51,41 +60,41 @@ Key:
 - [ ] `{` or `⇞ Home` jump to first node
 - [ ] `}` or `⇟ End` jump to last node
 - [ ] `⌘ ↑` selects parent way
-- [ ]  `\` or `Pause` switches parent way [#517](https://github.com/facebookincubator/RapiD/issues/517)
+- [ ]  `\` or `Pause` switches parent way 
 
 ### With Way Selected
-- [ ]   `⌘ ↓` selects child nodes ~[#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
+- [ ]   `⌘ ↓` selects child nodes 
 
 ## Editing
 
 ### Drawing
 - [ ] `1` Add Point mode
-- [ ] `2` Add Line mode ~[#518](https://github.com/facebookincubator/RapiD/issues/518)~ FIXED!
-- [ ] `3` Add Area mode [#519](https://github.com/facebookincubator/RapiD/issues/519)
-- [ ] `N` Add Note mode [#520](https://github.com/facebookincubator/RapiD/issues/520), 
-- [ ] l-click, tap, or `Spacebar` should add a point or note while in this mode [#521](https://github.com/facebookincubator/RapiD/issues/521)
+- [ ] `2` Add Line mode 
+- [ ] `3` Add Area mode
+- [ ] `N` Add Note mode
+- [ ] l-click, tap, or `Spacebar` should add a point or note while in this mode 
 - [ ] `⌥ Option` holding should disable point snapping 
 - [ ] ` ↵Return or ⎋Esc` should finish drawing a line or area
 
 ### Commands
 - [ ] `⌘ Cmd + C` copies selected feature
-- [ ] :bug: `⌘ Cmd + V` pastes selected feature [#523](https://github.com/facebookincubator/RapiD/issues/523)
+- [ ] :bug: `⌘ Cmd + V` pastes selected feature 
 - [ ] `⌘ Cmd + Z` Undoes last edit
 - [ ] `⌘ Cmd + ⇧ Shift + Z` Redoes last edit
 - [ ] `⌘ Cmd + S` saves changes to OSM
 
 ### RapiD AI-Assist
-- [ ] `A`   adds the selected rapid feature ~[#522](https://github.com/facebookincubator/RapiD/issues/522)~ FIXED!
-- [ ] `D`   ignores the selected feature ~[#522](https://github.com/facebookincubator/RapiD/issues/522)~ FIXED!
+- [ ] `A`   adds the selected rapid feature 
+- [ ] `D`   ignores the selected feature 
 
 ### Operations
 - [ ] `A` continues a line at the selected endpoint
-- [ ] `C`  combines (merges) selected features ~(Can't multi-select because of [#530](https://github.com/facebookincubator/RapiD/issues/530)~ FIXED!
-- [ ] `D`  disconnects the selected features ~(Can't disconnect because of [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
-- [ ] `E`  extracts a point from a feature ~(Can't extract because that selects multiple [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
-- [ ] `X`  splits features at the selected points ~(Can't split because that selects both split way segments [#530](https://github.com/facebookincubator/RapiD/issues/530) )~ FIXED!
+- [ ] `C`  combines (merges) selected features 
+- [ ] `D`  disconnects the selected features 
+- [ ] `E`  extracts a point from a feature 
+- [ ] `X`  splits features at the selected points
 - [ ] `v` reverses the selected features
-- [ ] `m` moves the selected features [#524](https://github.com/facebookincubator/RapiD/issues/524)
+- [ ] `m` moves the selected features
 - [ ] `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
 - [ ] `⌥Option ⇧Shift` + `↓, ↑, ←, →` nudge the feature by a lot [#525](https://github.com/facebookincubator/RapiD/issues/525)
 - [ ] `⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
@@ -97,7 +106,7 @@ Key:
 - [ ] `T` flips features across the long axis
 - [ ] `Y flips features across the shorter axis
 - [ ] `⌘Cmd + ⌫Delete` deletes the selected feature
-- [ ]   `⇧Shift + C` cycles the road tag preset for a way ~[#527](https://github.com/facebookincubator/RapiD/issues/527)~ FIXED!
+- [ ]   `⇧Shift + C` cycles the road tag preset for a way 
 
 ## Tools
 
@@ -107,3 +116,80 @@ Key:
 - [ ] `⌘Cmd + ⇧Shift + H` Toggles History panel
 - [ ] `⌘Cmd + ⇧Shift + L` Toggles Location panel
 - [ ] `⌘Cmd + ⇧Shift + M` Toggles Measurement panel
+
+
+## Drawing
+
+### Points
+- [ ] Clicking an empty map area creates a new node. 
+- [ ] Clicking on an existing vertex creates a new node.
+- [ ] After node creation, the 'tag this feature' dialog appears in the sidebar, prompting the user to classify the feature. 
+- [ ] Directional points show their facing with viewfield cones
+
+### Ways 
+#### All new nodes
+- [ ] Creating a new way works by just mouse clicking from point to point, ending by clicking the same point twice. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Same, but with clicking the FIRST point to close the way. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Hitting ESC can end the draw mode. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+#### Combination of new / existing vertices / points
+- [ ] Creating a new way works by just mouse clicking from point to point, ending by clicking the same point twice. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Same, but with clicking the FIRST point to close the way. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Hitting ESC can end the draw mode. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+#### New way from ONLY existing vertices / points
+- [ ] Creating a new way works by just mouse clicking from point to point, ending by clicking the same point twice. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Same, but with clicking the FIRST point to close the way. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Hitting ESC can end the draw mode. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+### Ways 
+#### All new nodes
+- [ ] Creating a new area works by just mouse clicking from point to point, ending by clicking the first point twice. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Hitting ESC can end the draw mode, auto-closing the area. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+#### Combination of new / existing vertices / points
+- [ ] Creating a new area works by just mouse clicking from point to point, ending by clicking the first point twice. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Same as previous creation test, but instead of clicking on the first node, hit ESC to end the draw mode. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+#### New area from ONLY existing vertices / points
+- [ ] Creating a new area works by just mouse clicking from point to point, ending by clicking the same point twice. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Same, but with clicking the FIRST point to close the area. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+- [ ] Hitting ESC can end the draw mode. 
+- [ ] History undo/redo for previous looks good and does not have 'extra' states in it. 
+
+
+# Walkthrough 
+## Get through all steps without help
+- [ ] Welcome
+- [ ] Navigation
+- [ ] Points
+- [ ] Areas
+- [ ] Ways
+- [ ] Buildings
+- [ ] Rapid
+- [ ] Finish
