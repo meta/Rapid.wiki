@@ -1,6 +1,7 @@
 Key: 
-:bug: is for a known bug that we still need to fix prior to getting this release out the door. Should also link out to issues created. 
-:ship: is for an issue whose bug as been squashed. Ship it!
+🐛  is for a known bug that we still need to fix prior to getting this release out the door. Should also link out to issues created. 
+🚢  is for an issue whose bug as been squashed. Ship it!
+⚠️ is for things we need to retest/look at some more. 
 
 
 # Test Suite passes
