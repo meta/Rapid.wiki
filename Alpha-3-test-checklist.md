@@ -69,50 +69,59 @@ Key:
 - [ ]  `\` or `Pause` switches parent way 
 - - 🐛 [Bug #634](https://github.com/facebookincubator/RapiD/issues/634)
 ### With Way Selected
-- [ ]   `⌘ ↓` selects child nodes 
+- [x]   `⌘ ↓` selects child nodes 
+- - Should double check this once [#634](https://github.com/facebookincubator/RapiD/issues/634) is fixed. 
 
 ## Editing
 
 ### Drawing
-- [ ] `1` Add Point mode
-- [ ] `2` Add Line mode 
-- [ ] `3` Add Area mode
+- [x] `1` Add Point mode
+- [x] `2` Add Line mode 
+- [x] `3` Add Area mode
 - [ ] `N` Add Note mode
-- [ ] l-click, tap, or `Spacebar` should add a point or note while in this mode 
-- [ ] `⌥ Option` holding should disable point snapping 
-- [ ] ` ↵Return or ⎋Esc` should finish drawing a line or area
+- - 🐛 Adding new note doesn't work [#636](https://github.com/facebookincubator/RapiD/issues/636)
+- - 🐛 Shortcut key doesn't enter new note mode [#637](https://github.com/facebookincubator/RapiD/issues/637)
+- [x] l-click, tap, or `Spacebar` should add a point or note while in this mode 
+- [x] `⌥ Option` holding should disable point snapping 
+- [x] ` ↵Return or ⎋Esc` should finish drawing a line or area
 
 ### Commands
 - [ ] `⌘ Cmd + C` copies selected feature
 - [ ] :bug: `⌘ Cmd + V` pastes selected feature 
-- [ ] `⌘ Cmd + Z` Undoes last edit
-- [ ] `⌘ Cmd + ⇧ Shift + Z` Redoes last edit
-- [ ] `⌘ Cmd + S` saves changes to OSM
+
+- - 🐛 Copying and Pasting don't work [#638](https://github.com/facebookincubator/RapiD/issues/638)
+- [x] `⌘ Cmd + Z` Undoes last edit
+- [x] `⌘ Cmd + ⇧ Shift + Z` Redoes last edit
+- [x] `⌘ Cmd + S` saves changes to OSM
 
 ### RapiD AI-Assist
-- [ ] `A`   adds the selected rapid feature 
-- [ ] `D`   ignores the selected feature 
+- [x] `A`   adds the selected rapid feature 
+- [x] `D`   ignores the selected feature 
 
 ### Operations
 - [ ] `A` continues a line at the selected endpoint
-- [ ] `C`  combines (merges) selected features 
-- [ ] `D`  disconnects the selected features 
+- - 🐛 Using the 'A' shortcut doesn't work [#639](https://github.com/facebookincubator/RapiD/issues/639)
+- [x] `C`  combines (merges) selected features 
+- [x] `D`  disconnects the selected features 
 - [ ] `E`  extracts a point from a feature 
-- [ ] `X`  splits features at the selected points
-- [ ] `v` reverses the selected features
-- [ ] `m` moves the selected features
+⚠️ not sure how to test this feature. How is this supposed to work? 
+- [x] `X`  splits features at the selected points
+- [x] `v` reverses the selected features
+- [m] `m` moves the selected features
 - [ ] `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
 - [ ] `⌥Option ⇧Shift` + `↓, ↑, ←, →` nudge the feature by a lot [#525](https://github.com/facebookincubator/RapiD/issues/525)
+
+🐛 these don't work! Moving something can only be done with the mouse. Can't remember if this was intentional or not. 
 - [ ] `⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
 - [ ] `⌥Option⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
-- [ ] `R` rotates the selected features
-- [ ] `Q` squares the corners of a line or area
-- [ ] `S` straightens the line or group of points
-- [ ] `O` circularizes a closed line or area
-- [ ] `T` flips features across the long axis
-- [ ] `Y flips features across the shorter axis
-- [ ] `⌘Cmd + ⌫Delete` deletes the selected feature
-- [ ]   `⇧Shift + C` cycles the road tag preset for a way 
+- [x] `R` rotates the selected features
+- [x] `Q` squares the corners of a line or area
+- [x] `S` straightens the line or group of points
+- [x] `O` circularizes a closed line or area
+- [x] `T` flips features across the long axis
+- [x] `Y flips features across the shorter axis
+- [x] `⌘Cmd + ⌫Delete` deletes the selected feature
+- [x]   `⇧Shift + C` cycles the road tag preset for a way 
 
 ## Tools
 
