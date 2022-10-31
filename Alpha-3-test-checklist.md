@@ -51,6 +51,7 @@ Key:
 ### Selecting Features 
 - [ ] l-click, tap, or space selects a feature
 - [ ]  shift + l-click selects multiple 
+- - 🐛 , but Bryan is actively working on fixing highlighting, hover, selections, etc: [#635](https://github.com/facebookincubator/RapiD/issues/635)
 - [ ]   shift+ l-click + drag draws a lasso selection around features 
 - - Known issue: stretch goal [#531](https://github.com/facebookincubator/RapiD/issues/531)
 - [x] `⌘ F` finds features matching search text
