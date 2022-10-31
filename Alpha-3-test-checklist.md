@@ -5,7 +5,8 @@ Key:
 
 
 # Test Suite passes
-- [ ] Fix any/all issues with 'npm test' that have crept in since our last release. 
+- [ ] Fix any/all issues with 'npm test' that have crept in since our last release: 
+- - 🐛 [uncomment renderer tests](https://github.com/facebookincubator/RapiD/issues/630)
 
 # Bundle size
    Inspect and compare bundle sizes and ensure: 
