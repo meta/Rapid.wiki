@@ -1,7 +1,6 @@
 Key: 
- is for issues that we aren't planning on shipping and are known to not be working. Each of these should have an issue link associated. 
- is for a known bug that we still need to fix prior to getting this release out the door. Should also link out to issues created. 
- is for an issue whose bug as been squashed. Ship it!
+:bug: is for a known bug that we still need to fix prior to getting this release out the door. Should also link out to issues created. 
+:ship: is for an issue whose bug as been squashed. Ship it!
 
 
 # Test Suite passes
@@ -37,35 +36,37 @@ Key:
 - [x] `⌃Ctrl + ⌘Cmd + F` or `F11` switch to full screen mode
 - - Still need to test F11, other shortcut works. 
 
-- [ ] `` ` `` key or `²` toggles the sidebar
-- [ ] `W` toggles wireframe mode
-- [ ] `⌥ W` toggles OSM data on/off
-- [ ] `/` toggles the minimap on/off
-- [ ]  `g` highlights unsaved edits [#509](https://github.com/facebookincubator/RapiD/issues/509) 
-- [ ] `Shift + R` Toggles rapid features on/off
+- [x] `` ` `` key or `²` toggles the sidebar
+- [x] `W` toggles wireframe mode
+- [x] `⌥ W` toggles OSM data on/off
+- [x] `/` toggles the minimap on/off
+- [ ]  `g` highlights unsaved edits
+- - Known Issue- stretch goal [#509](https://github.com/facebookincubator/RapiD/issues/509) 
+- [x] `Shift + R` Toggles rapid features on/off
 
 ### Help 
-- [ ] `H` toggles help
-- [ ] `?` toggles keyboard shortcuts
+- [x] `H` toggles help
+- [x] `?` toggles keyboard shortcuts
 
-### Selecting Features
+### Selecting Features 
 - [ ] l-click, tap, or space selects a feature
 - [ ]  shift + l-click selects multiple 
-- [ ]   shift+ l-click + drag draws a lasso selection around features [#531](https://github.com/facebookincubator/RapiD/issues/531)
-- [ ] `⌘ F` finds features matching search text
+- [ ]   shift+ l-click + drag draws a lasso selection around features 
+- - Known issue: stretch goal [#531](https://github.com/facebookincubator/RapiD/issues/531)
+- [x] `⌘ F` finds features matching search text
 
 ### With features selected
-- [ ]  Right-click or long press or menu button (space bar) toggles the edit menu 
-- [ ] `Z` zooms to the selected features
+- [x]  Right-click or long press or menu button (space bar) toggles the edit menu 
+- [x] `Z` zooms to the selected features
 
 ### With node selected
-- [ ] `[` or `↖ PgUp` jump to previous node
-- [ ] `]` or `↘ PgDown` jump to next node
-- [ ] `{` or `⇞ Home` jump to first node
-- [ ] `}` or `⇟ End` jump to last node
-- [ ] `⌘ ↑` selects parent way
+- [x] `[` or `↖ PgUp` jump to previous node
+- [x] `]` or `↘ PgDown` jump to next node
+- [x] `{` or `⇞ Home` jump to first node
+- [x] `}` or `⇟ End` jump to last node
+- [x] `⌘ ↑` selects parent way
 - [ ]  `\` or `Pause` switches parent way 
-
+- - 🐛 [Bug #634](https://github.com/facebookincubator/RapiD/issues/634)
 ### With Way Selected
 - [ ]   `⌘ ↓` selects child nodes 
 
