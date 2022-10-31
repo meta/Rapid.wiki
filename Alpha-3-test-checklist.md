@@ -112,7 +112,7 @@ Key:
 - [ ] `⇧Shift` + `↓, ↑, ←, →` nudge the feature by a small amount [#525](https://github.com/facebookincubator/RapiD/issues/525)
 - [ ] `⌥Option ⇧Shift` + `↓, ↑, ←, →` nudge the feature by a lot [#525](https://github.com/facebookincubator/RapiD/issues/525)
 
-🐛 these don't work! Moving something can only be done with the mouse. Can't remember if this was intentional or not. 
+🐛 ⚠️  these don't work! Moving something can only be done with the mouse. Can't remember if this was intentional functionality deprecation or not. 
 - [ ] `⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
 - [ ] `⌥Option⇧Shift` + `+` or `-` scales the feature [#526](https://github.com/facebookincubator/RapiD/issues/526)
 - [x] `R` rotates the selected features
