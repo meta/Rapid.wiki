@@ -23,7 +23,7 @@ Key:
 - [x] `+` and `-` keys zoom in and out
 - [x] `⌥ -` and `⌥ +` zoom the map more
 - [ ] `L` zooms to location
-- - Did this get removed? I don't see it in the help anymore. The 'Show My Location' button does work though. 
+- - ⚠️ Did this get removed? I don't see it in the help anymore. The 'Show My Location' button does work though. 
 
 ### Display Options
 
