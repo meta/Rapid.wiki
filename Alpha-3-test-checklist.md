@@ -10,30 +10,33 @@ Key:
 
 # Bundle size
    Inspect and compare bundle sizes and ensure: 
-- [ ] No imports are double-included
-- [ ] No bundled dependencies are unexpectedly large
+- [x] No imports are double-included
+- [x] No bundled dependencies are unexpectedly large
 
 #Keyboard Shortcuts
 
 ## Browsing: 
 
 ### Navigation
-- [ ] Arrow keys pan the map `↓, ↑, ←, →`
-- [ ] `⌥` + Arrow keys pan the map more
-- [ ] `+` and `-` keys zoom in and out
-- [ ] `⌥ -` and `⌥ +` zoom the map more
+- [x] Arrow keys pan the map `↓, ↑, ←, →`
+- [x] `⌥` + Arrow keys pan the map more
+- [x] `+` and `-` keys zoom in and out
+- [x] `⌥ -` and `⌥ +` zoom the map more
 - [ ] `L` zooms to location
+- - Did this get removed? I don't see it in the help anymore. The 'Show My Location' button does work though. 
 
 ### Display Options
 
-- [ ] `B` Toggles the imagery pane
-- [ ] `⌘+B` switches to last background
-- [ ] `,` switches to previous background in list
-- [ ] `.` switches to next background in list 
-- [ ] `F` toggles the map data pane
-- [ ] `I` toggles the validation issues pane
-- [ ] `P` Toggles the user preferences pane
-- [ ] `⌃Ctrl + ⌘Cmd + F` or `F11` switch to full screen mode
+- [x] `B` Toggles the imagery pane
+- [x] `⌘+B` switches to last background
+- [x] `,` switches to previous background in list
+- [x] `.` switches to next background in list 
+- [x] `F` toggles the map data pane
+- [x] `I` toggles the validation issues pane
+- [x] `P` Toggles the user preferences pane
+- [x] `⌃Ctrl + ⌘Cmd + F` or `F11` switch to full screen mode
+- - Still need to test F11, other shortcut works. 
+
 - [ ] `` ` `` key or `²` toggles the sidebar
 - [ ] `W` toggles wireframe mode
 - [ ] `⌥ W` toggles OSM data on/off
