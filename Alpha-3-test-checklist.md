@@ -80,8 +80,8 @@ Key:
 - [x] `2` Add Line mode 
 - [x] `3` Add Area mode
 - [ ] `N` Add Note mode
-- - 🐛 Adding new note doesn't work [#636](https://github.com/facebookincubator/RapiD/issues/636)
-- - 🐛 Shortcut key doesn't enter new note mode [#637](https://github.com/facebookincubator/RapiD/issues/637)
+- - 🚢  ~Adding new note doesn't work [#636](https://github.com/facebookincubator/RapiD/issues/636)~ Fixed!
+- - 🚢  ~Shortcut key doesn't enter new note mode [#637](https://github.com/facebookincubator/RapiD/issues/637)~ Fixed!
 - [x] l-click, tap, or `Spacebar` should add a point or note while in this mode 
 - [x] `⌥ Option` holding should disable point snapping 
 - [x] ` ↵Return or ⎋Esc` should finish drawing a line or area
