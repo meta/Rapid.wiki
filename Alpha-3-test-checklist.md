@@ -201,10 +201,12 @@ Key:
 
 # Walkthrough 
 ## Get through all steps without help
-- [ ] Welcome
-- [ ] Navigation
-- [ ] Points
-- [ ] Areas
+- [X] Welcome
+- [X] Navigation
+- [X] Points
+- -  🚢 ~[#646](https://github.com/facebookincubator/RapiD/issues/646)~ Fixed
+- -  🚢 ~[#647](https://github.com/facebookincubator/RapiD/issues/646)~ Fixed
+- [X] Areas
 - [ ] Ways
 - [ ] Buildings
 - [ ] Rapid
